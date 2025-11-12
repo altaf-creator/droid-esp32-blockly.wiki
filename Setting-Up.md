@@ -19,6 +19,7 @@ Here are some (hopefully) detailed explanations on how to set it up and some exp
 Blockly uses the ESP32 board’s GPIO pin numbers to control and read connected components. However, these mappings can be customized, which will be explained in [HardwareConstants under Setting Up Blockly](#HardwareConstants) later. If you prefer not to modify any Blockly configurations, the following shows the default wiring of the kit to the ESP32’s GPIO pins.
 
 # Setting Up Blockly
+An instance of this R32-D32 droid Blockly Code Editor instance thingy is already hosted in this repository's GitHub pages, [https://altaf-creator.github.io/droid-esp32-blockly/](https://altaf-creator.github.io/droid-esp32-blockly/)
 ## Cloning
 ## HardwareConstants
 ## Running a Development Server
