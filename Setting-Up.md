@@ -21,7 +21,11 @@ Blockly uses the ESP32 board’s GPIO pin numbers to control and read connected 
 ![pin layout](https://raw.githubusercontent.com/altaf-creator/droid-esp32-blockly/refs/heads/main/esp32%20droid%20pinout.png)
 
 ## Setting Up the ESP32 Board
+### MicroPython Firmware
 Flash the MicroPython firmware.
+### Non-Built-in Libraries
+* micropython-hcsr04
+* DCMotor
 
 # Setting Up Blockly
 An instance of this R32-D32 droid Blockly Code Editor instance thingy is already hosted in this repository's GitHub pages, [https://altaf-creator.github.io/droid-esp32-blockly/](https://altaf-creator.github.io/droid-esp32-blockly/).
