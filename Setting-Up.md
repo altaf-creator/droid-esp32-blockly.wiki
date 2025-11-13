@@ -18,6 +18,8 @@ Here are some (hopefully) detailed explanations on how to set it up and some exp
 
 Blockly uses the ESP32 board’s GPIO pin numbers to control and read connected components. However, these mappings can be customized, which will be explained in [HardwareConstants under Setting Up Blockly](#HardwareConstants) later. If you prefer not to modify any Blockly configurations, the following shows the default wiring of the kit to the ESP32’s GPIO pins.
 
+![pin layout](https://raw.githubusercontent.com/altaf-creator/droid-esp32-blockly/refs/heads/main/esp32%20droid%20pinout.png)
+
 ## Setting Up the ESP32 Board
 Flash the MicroPython firmware.
 
