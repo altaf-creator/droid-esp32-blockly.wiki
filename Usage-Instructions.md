@@ -10,6 +10,6 @@ Creating your first R32-D32 Droid Kit is easy! Here's a detailed step-by-step in
 6. Your code is flashed!
 
 # How it Works
-TODO :)
+TODO :) Look at [index.js and a Quick Overview of Blockly](https://github.com/altaf-creator/droid-esp32-blockly/wiki/index.js-and-a-Quick-Overview-of-Blockly)
 * uses blockly to generate mpy code
 * uses web serial to flash the code to main.py in the ESP32
