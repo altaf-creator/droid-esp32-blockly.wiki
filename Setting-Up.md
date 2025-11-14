@@ -22,8 +22,11 @@ Blockly uses the ESP32 board’s GPIO pin numbers to control and read connected 
 
 ## Setting Up the ESP32 Board
 ### MicroPython Firmware
-Flash the MicroPython firmware.
+In order to make a droid kit compatible with this Blockly code editor, you will need ot flash the MicroPython firmware. The official documentation provides a very comprehensive instructions on how to do so.
+
+[1. Getting started with MicroPython on the ESP32](https://docs.micropython.org/en/latest/esp32/tutorial/intro.html)
 ### Non-Built-in Libraries
+After flashing the MicroPython firmware,
 * micropython-hcsr04
 * DCMotor
 
