@@ -2,5 +2,5 @@ The R32-D32 Droid Blockly thing + the actual kit wiki. Welcome!
 
 Here are some quick but salient links that you might want to look at:
 * [Usage Instructions](https://github.com/altaf-creator/droid-esp32-blockly/wiki/Usage-Instructions)
-    * Technical information: [Quick Overview of R32‐D32 Blockly Code Editor](https://github.com/altaf-creator/droid-esp32-blockly/wiki/Quick-Overview-of-R32%E2%80%90D32-Blockly-Code-Editor)
+    * Technical information: [Technicalities of the R32-D32 Blockly Code Editor](https://github.com/altaf-creator/droid-esp32-blockly/wiki/Technicalities-of-R32%E2%80%90D32-Blockly-Code-Editor)
 * [Setting Up](https://github.com/altaf-creator/droid-esp32-blockly/wiki/Setting-Up)
