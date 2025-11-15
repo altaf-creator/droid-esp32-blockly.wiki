@@ -1,5 +1,6 @@
 # Google's Blockly Overview
 ## Blocks Workspace
+The workspace is the main and most important part of Blockly, and hence the R32‐D32 Blockly Code Editor. It contains the blocks for the user to write their program.
 
 A more detailed explanation on how to create and modify blocks is explained here.
 ## Code Generation
