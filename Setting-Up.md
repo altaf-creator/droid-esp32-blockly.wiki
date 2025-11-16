@@ -52,11 +52,84 @@ This section will explain how to install the libraries using Thonny, an IDE that
 > Try pressing `Ctrl-C` or `Cmd-C` if Thonny says the device is busy. This will end the current running program, and allows Thonny to interact with the REPL.
 
 # Setting Up Blockly
-An instance of this R32-D32 droid Blockly Code Editor instance thingy is already hosted in this repository's GitHub pages, [https://altaf-creator.github.io/droid-esp32-blockly/](https://altaf-creator.github.io/droid-esp32-blockly/).
+You should be able to control any R32-D32 droid using the default instance hosted on this repo's GitHub Pages, [https://altaf-creator.github.io/droid-esp32-blockly/](https://altaf-creator.github.io/droid-esp32-blockly/).
 
-However, if you prefer to host it yourself...
+However, if you prefer to host it yourself or to customise it...
 
 ## Cloning
+Make sure you have `npm` and `git` installed.
+
+```
+git clone https://github.com/altaf-creator/droid-esp32-blockly.git
+cd droid-esp32-blockly.git
+```
+
+You've got the project! Pretty simple.
+
 ## HardwareConstants
+
+The R32-D32 Droid Blockly Code Editor (more specifically, its MicroPython code generator) relies on Pin numbers to control and read its components. This means that the R32-D32 Droid Blockly Code Editor by default might not work if the droid ESP32 is wired differently. You are able to change the pin configuration of the components by editing **HardwareConstants**.
+
+HardwareConstants is stored under `src/hardwareConstants.js`. There should be ample explanation about each constants.
+
+<details>
+<summary>The default configuration of `src/hardwareConstants.js` is the following:</summary>
+
+```js
+//// --- outputs --- ////
+// The GPIO pin (output) for the WS2811 light strip. 
+export const PINOUT_LIGHTS = 16
+// The built-in on-board LED on ESP WROOM 32.
+export const PINOUT_ON_BOARD_LED = 2
+// The GPIO pin (output, PWM) for the head servo.
+export const PINOUT_HEAD_SERVO = 0
+// The GPIO pin (output, PWM) for the front wheel servo.
+export const PINOUT_FRONT_SERVO = 4
+// The GPIO pin (output) for the motor driver's Input pin 1
+// that controls the direction of the wheel. Backwards if HIGH.
+export const PINOUT_DCMOTOR_PIN1 = 17
+// The GPIO pin (output) for the motor driver's Input pin 2
+// that controls the direction of the wheel. Forwards if HIGH.
+export const PINOUT_DCMOTOR_PIN2 = 18
+// The GPIO pin (output, PWM) for the DC motor driver enabler.
+// This pin is for speed control, and enabling or 
+// disabling of the motor itself.
+export const PINOUT_DCMOTOR_ENABLE = 19
+// The GPIO pin (input, ANALOG) for the TRIGGER PIN of the ultrasonic sensor.
+export const PINOUT_ULTRASONIC_TRIG = 25
+
+//// --- inputs --- ////
+// The GPIO pin (input) for the temperature and humidity sensor.
+export const PININ_DHT = 35
+// The GPIO pin (input, ANALOG) for the photoresistive light sensor.
+export const PININ_PHOTORESISTOR = 34
+// The GPIO pin (input, ANALOG) for the ECHO PIN of the ultrasonic sensor.
+export const PININ_ULTRASONIC_ECHO = 26
+// The GPIO pin (input) for the A Button.
+export const PININ_BTN_A = 32
+// The GPIO pin (input) for the B Button.
+export const PININ_BTN_B = 33
+
+//// --- hardware constants --- ////
+// The 0deg PWM duty cycle for the servo. Might differ per servo.
+export const HARDWARE_SERVO_MINDUTY = 34
+// The 180deg PWM duty cycle for the servo. Might differ per servo.
+export const HARDWARE_SERVO_MAXDUTY = 136
+// By default, Pin.duty does not block. Hence, the 
+// project adds a time.sleep after Pin.duty to have 
+// some blocking to ensure the servo turns fully. 
+// This line defines how long the blocking time is.
+export const HARDWARE_SERVO_BLOCKING_TIME = .5
+```
+<details>
+
 ## Running a Development Server
+If you want to test out the R32-D32 Droid Blockly Code Editor instance locally, you can run `npm run start` to run the development server. (copied from Google/RaspberryPiFoundation's default sample README.md) This mode generates source maps and ingests the source maps created by Blockly, so that you can debug using unminified code.
+
 ## Building Blockly for Production
+(also copied from Google/RaspberryPiFoundation's default sample README.md)
+To deploy your app so that others can use it, run npm run build to run a production build. This will bundle your code and minify it to reduce its size. You can then host the contents of the dist directory on a web server of your choosing.
+
+(no longer copied)
+
+Running this instance on GitHub pages is pretty simple, and it is what this default instance is using.
