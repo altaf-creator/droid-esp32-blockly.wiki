@@ -27,7 +27,7 @@ A more detailed explanation on code generation works and how to expand it is exp
 These are some additional system that I added on top of Blockly to make it work with the R32-D32 Droid Kit.
 
 ## Flashing Generated Code to ESP32
-The R32‐D32 Blockly Code Editor uses USB Serial to write it's code to the kit by using the WebSerial API. The code editor connects to the ESP32's MicroPython REPL, aborts the current running program by sending `Ctrl-C` twice, then writes the [generated code](#Code%20Generation) by executing MicroPython's built-in `os.write()` method to the `main.py` file that will be automatically run on boot. Finally, the ESP32 will be rebooted to run the `main.py` file by running yet another MicroPython's built-in `machine.reset()` method.
+The R32‐D32 Blockly Code Editor uses USB Serial to write it's code to the kit by using the WebSerial API. The code editor connects to the ESP32's MicroPython REPL, aborts the current running program by sending `Ctrl-C` twice, then writes the [generated code](#code-generation) by executing MicroPython's built-in `os.write()` method to the `main.py` file that will be automatically run on boot. Finally, the ESP32 will be rebooted to run the `main.py` file by running yet another MicroPython's built-in `machine.reset()` method.
 
 ## Miscellaneous Systems
 * hardware constants
