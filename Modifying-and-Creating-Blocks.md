@@ -12,12 +12,12 @@ machine
 time
 esp32
 network
+dht
 neopixel
 ```
 
 Additional Libraries (not built-in):
 ```
-dht
 dcmotor
 hcsr04
 ```
