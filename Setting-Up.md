@@ -132,15 +132,16 @@ export const HARDWARE_SERVO_MAXDUTY = 136
 // This line defines how long the blocking time is.
 export const HARDWARE_SERVO_BLOCKING_TIME = .5
 ```
-<details>
+</details>
 
 ## Running a Development Server
-If you want to test out the R32-D32 Droid Blockly Code Editor instance locally, you can run `npm run start` to run the development server. (copied from Google/RaspberryPiFoundation's default sample README.md) This mode generates source maps and ingests the source maps created by Blockly, so that you can debug using unminified code.
+If you want to test out the R32-D32 Droid Blockly Code Editor instance locally, you can run `npm run start` to run the development server. 
+
+copied from Google/RaspberryPiFoundation's default sample README.md,
+> This mode generates source maps and ingests the source maps created by Blockly, so that you can debug using unminified code.
 
 ## Building Blockly for Production
-(also copied from Google/RaspberryPiFoundation's default sample README.md)
-To deploy your app so that others can use it, run npm run build to run a production build. This will bundle your code and minify it to reduce its size. You can then host the contents of the dist directory on a web server of your choosing.
-
-(no longer copied)
+also copied from Google/RaspberryPiFoundation's default sample README.md,
+> To deploy your app so that others can use it, run npm run build to run a production build. This will bundle your code and minify it to reduce its size. You can then host the contents of the dist directory on a web server of your choosing.
 
 Running this instance on GitHub pages is pretty simple, and it is what this default instance is using.
