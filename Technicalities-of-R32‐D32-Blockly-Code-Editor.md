@@ -1,4 +1,6 @@
 # Google's Blockly Overview
+This project is based on [Google's, now RaspberryPiFoundation's Blockly project](https://github.com/RaspberryPiFoundation/blockly). Therefore, it's quite important for me to explain briefly how Blockly works by default and here.
+
 ## Blocks Workspace
 The workspace is the main and most important part of Blockly, and hence the R32‐D32 Blockly Code Editor. It contains the blocks for the user to write their program.
 
