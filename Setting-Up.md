@@ -28,6 +28,8 @@ In order to make a droid kit compatible with this Blockly code editor, you will 
 ### Non-Built-in Libraries
 After flashing the MicroPython firmware, you'll need to install some libraries required to drive some components of the kit.
 
+All the imported libraries used and hence required by this code editor is listed [here](https://github.com/altaf-creator/droid-esp32-blockly/wiki/Modifying-and-Creating-Blocks#code-generation:~:text=Built,hcsr04)
+
 This section will explain how to install the libraries using Thonny, an IDE that can easily let you connect to an ESP32 board and create a file in its filesystem.
 
 1. [Download Thonny](https://thonny.org/)
