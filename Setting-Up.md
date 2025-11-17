@@ -28,7 +28,7 @@ In order to make a droid kit compatible with this Blockly code editor, you will 
 ### Non-Built-in Libraries
 After flashing the MicroPython firmware, you'll need to install some libraries required to drive some components of the kit.
 
-All the imported libraries used and hence required by this code editor is listed [here](https://github.com/altaf-creator/droid-esp32-blockly/wiki/Modifying-and-Creating-Blocks#code-generation:~:text=Built,hcsr04)
+All the imported libraries used and hence required by this code editor is listed [here](https://github.com/altaf-creator/droid-esp32-blockly/wiki/Modifying-and-Creating-Blocks#code-generation:~:text=Built,hcsr04).
 
 The non-built-in libraries required are:
 * [`dcMotor.py` by **Random Nerd Tutorials**](https://github.com/RuiSantosdotme/Random-Nerd-Tutorials/blob/master/Projects/ESP-MicroPython/dcmotor.py)
