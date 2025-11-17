@@ -30,19 +30,28 @@ After flashing the MicroPython firmware, you'll need to install some libraries r
 
 All the imported libraries used and hence required by this code editor is listed [here](https://github.com/altaf-creator/droid-esp32-blockly/wiki/Modifying-and-Creating-Blocks#code-generation:~:text=Built,hcsr04)
 
-This section will explain how to install the libraries using Thonny, an IDE that can easily let you connect to an ESP32 board and create a file in its filesystem.
+The non-built-in libraries required are:
+* [`dcMotor.py` by **Random Nerd Tutorials**](https://github.com/RuiSantosdotme/Random-Nerd-Tutorials/blob/master/Projects/ESP-MicroPython/dcmotor.py)
+* [`micropython-hcsr04` by **rsc1975**](https://github.com/rsc1975/micropython-hcsr04/blob/master/hcsr04.py)
 
+This section will explain how to install those libraries using Thonny, an IDE that can easily let you connect to an ESP32 board and create a file in its filesystem.
+
+#### Installing and Initialising Thonny
 1. [Download Thonny](https://thonny.org/)
 2. Connect your ESP32 board to your computer. Make sure to use a USB cable that supports data transfer.
 3. In the menu bar, open "Run", then select **"Configure interpreter..."**.
 3. Select **"MicroPython (ESP32)"** for the section "Which kind of interpreter should Thonny use for running your code?"
 4. Under "Details" > "Port or WebREPL", select the board tty, or just choose **"< Try to detect port automatically >"**
 5. Press `RESET` on your board, and Thonny should be able to connect to the board via serial.
+
+#### Installing [`micropython-hcsr04` by **rsc1975**](https://github.com/rsc1975/micropython-hcsr04/blob/master/hcsr04.py)
 6. Press **New** on the toolbar to create a new file, or press `Ctrl-N` or `Cmd-N`.
 7. Paste in the `micropython-hcsr04` library made by **rsc1975** to control the Ultrasonic sensor. The source code is stored in the root folder of this repository, or copy from the original source [here](https://github.com/rsc1975/micropython-hcsr04/blob/master/hcsr04.py).
 8. Save the file by pressing the **Save** button on the toolbar, or by pressing `Ctrl-S` or `Cmd-S`.
 10. You will be prompetd "Where to save to?". Select "MicroPython device".
 11. In the root folder, save it as `micropython-hcsr04.py` (must be exact).
+
+#### Installing [`dcMotor.py` by **Random Nerd Tutorials**](https://github.com/RuiSantosdotme/Random-Nerd-Tutorials/blob/master/Projects/ESP-MicroPython/dcmotor.py)
 12. Press **New** on the toolbar to create a new file, or press `Ctrl-N` or `Cmd-N`.
 7. Paste in the `DCMotor` library to control the DCMotor made by **Random Nerd Tutorials**. The source code is stored in the root folder of this repository, or copy from the original source [here](https://github.com/RuiSantosdotme/Random-Nerd-Tutorials/blob/master/Projects/ESP-MicroPython/dcmotor.py).
 8. Save the file by pressing the **Save** button on the toolbar, or by pressing `Ctrl-S` or `Cmd-S`.
