@@ -5,14 +5,13 @@ The workspace is the main and most important part of Blockly, and hence the R32â
 A more detailed explanation on how to create and modify blocks is explained [here]().
 
 ## Code Generation
-(copied from [the official docs](https://developers.google.com/blockly/guides/create-custom-blocks/code-generation/overview))
-Code generation is the process of turning the blocks on a workspace into a string of code that can be executed.
+From the [the official docs](https://developers.google.com/blockly/guides/create-custom-blocks/code-generation/overview),
+> Code generation is the process of turning the blocks on a workspace into a string of code that can be executed.  
+>
+> Code generation is extremely important, because it is what allows your blocks to actually do things, [...]
+>
+> You can't "run" blocks directly. Instead you generate code strings, and then execute those.
 
-Code generation is extremely important, because it is what allows your blocks to actually do things, [...]
-
-You can't "run" blocks directly. Instead you generate code strings, and then execute those.
-
-(no longer copied)
 
 Hence, each block represents a part of a code or a code string, and all blocks will result in a complete program.
 
