@@ -65,7 +65,7 @@ To define a block, create a new object literal under a category's contents prope
 
 ## Buttons and Labels
 
-# Block Definiton
+# Block Definition
 However, toolbox.js only defines where the blocks are located and how to organise them. Each blocks needs a more specific definition on its appearance and its function.
 
 # Code Generation
