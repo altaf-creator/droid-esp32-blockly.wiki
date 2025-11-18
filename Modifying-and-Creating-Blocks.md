@@ -132,6 +132,7 @@ It's better understood with an example. Here's an example:
 > Do read the [official documentation](https://developers.google.com/blockly/guides/configure/web/toolboxes/preset). They have a better explanation.
 
 ## Buttons and Labels
+Check out the [official documentation](https://developers.google.com/blockly/guides/configure/web/toolboxes/buttons).
 
 # Block Definition
 However, toolbox.js only defines where the blocks are located and how to organise them. Each blocks needs a more specific definition on its appearance and its function.
