@@ -58,15 +58,91 @@ To define a block, create a new object literal under a category's contents prope
 | --- | --- |
 | `kind` | the kind of object in the category. should be `'block'` since you want to define a block |
 | `type` | the identifier of the block. must be unique. will be used in [Block Definition](#block-definition) |
-| `categorystyle` | style of category. kind of like a class in css. check out the [official documentation on how to style a category](#). |
-| `contents` | the contents of the category. usually includes block object literals or labels and buttons. |
 
 ### Inputs
+> [!NOTE]
+> This section only covers a portion of Blockly's capabilities related to preset blocks, focusing on the features that has been used thus far by this code editor. However, you can extend the R32-D32 Blockly Code Editor's functionality using other methods not explained here. For a more detailed explanation, refer to the [official documentation](https://developers.google.com/blockly/guides/configure/web/toolboxes/preset). They have a better explanation.
+
+![block with input, a print block with the input of a string block](https://i.imgur.com/tj1CMfY.png)
+
+A block might need an input such as a field or another block. To do so, add a new property in the block object literal, called `inputs`.
+
+```js
+				{
+					kind: 'block',
+					type: 'block_identifier',
+					inputs: {
+						INPUT_IDENTIFIER: {
+							shadow: {
+								type: 'block_identifier_2',
+								fields: {
+									INPUT_IDENTIFIER_OF_BLOCK_IDENTIFIER_2: 10,
+								},
+							},
+						},
+					},
+				},
+```
+
+| property | explanation |
+| --- | --- |
+| `inputs` | a property that can store multiple properties containing object literals |
+
+Each input in a block requires an identifier, and it is done so by naming the property to its identifier. A usual convention is to make it fully capital. In the example above, the block only has one input, with an identifier of `INPUT_IDENTIFIER`.
+
+| property | explanation |
+| --- | --- |
+| `shadow` | an input can include shadow blocks, which basically are placeholder child blocks to be inputted to this block. |
+
+The shadow block is a child of the defined block. It can be replaced by another block if placed by the user, but it's already functional. This shadow block contains an object literal, with the following properties:
+
+| property | explanation |
+| --- | --- |
+| `type` | the block identifier of the shadow block. the block in this property should be a block that can output a value to be inputted to its parent block, the block you're defining |
+| `fields` | usually, input blocks has fields that can be modified. Fields are different, but are similar to inputs, but it does not require a shadow block or any block. Do read the official documentation. |
+
+It's better understood with an example. Here's an example:
+
+```js
+				{
+					kind: 'block',
+					type: 'movement_main_forward',
+					inputs: {
+						NUM: {
+							shadow: {
+								type: 'math_number',
+								fields: {
+									NUM: 10,
+								},
+							},
+						},
+						SPEED: {
+							shadow: {
+								type: 'math_range_100', // a custom block
+								fields: {
+									NUM: 50,
+								},
+							},
+						},
+					},
+				},
+
+```
+> [!NOTE]
+> Do read the [official documentation](https://developers.google.com/blockly/guides/configure/web/toolboxes/preset). They have a better explanation.
 
 ## Buttons and Labels
 
 # Block Definition
 However, toolbox.js only defines where the blocks are located and how to organise them. Each blocks needs a more specific definition on its appearance and its function.
+
+## Input Blocks
+
+## Statement Blocks
+
+### with Parameter(s)
+
+## Loop Blocks
 
 # Code Generation
 The file located to generate MicroPython code is located at [`src/generators/micropython.js`]().
