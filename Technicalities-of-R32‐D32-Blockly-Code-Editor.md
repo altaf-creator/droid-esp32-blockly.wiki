@@ -1,3 +1,5 @@
+![blockly_to_esp32_diagram](https://raw.githubusercontent.com/altaf-creator/droid-esp32-blockly/refs/heads/main/blockly_to_esp32.svg)
+
 # Google's Blockly Overview
 This project is based on [Google's, now RaspberryPiFoundation's Blockly project](https://github.com/RaspberryPiFoundation/blockly). Therefore, it's quite important for me to explain briefly how Blockly works by default and here.
 
