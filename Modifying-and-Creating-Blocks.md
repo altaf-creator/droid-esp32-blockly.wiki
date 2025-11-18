@@ -101,7 +101,9 @@ The shadow block is a child of the defined block. It can be replaced by another 
 | `type` | the block identifier of the shadow block. the block in this property should be a block that can output a value to be inputted to its parent block, the block you're defining |
 | `fields` | usually, input blocks has fields that can be modified. Fields are different, but are similar to inputs, but it does not require a shadow block or any block. Do read the official documentation. |
 
-It's better understood with an example. Here's an example:
+It's better understood with an example. Here's an example. Do note that you still can't fully define a block just by defining it's toolbox configuration.
+
+![block example](https://i.imgur.com/9cFui31.png)
 
 ```js
 				{
@@ -131,19 +133,60 @@ It's better understood with an example. Here's an example:
 > [!NOTE]
 > Do read the [official documentation](https://developers.google.com/blockly/guides/configure/web/toolboxes/preset). They have a better explanation.
 
+Alright. Next step, editing the actual [Block Definition](#block-definition).
+
 ## Buttons and Labels
 Check out the [official documentation](https://developers.google.com/blockly/guides/configure/web/toolboxes/buttons).
 
 # Block Definition
-However, toolbox.js only defines where the blocks are located and how to organise them. Each blocks needs a more specific definition on its appearance and its function.
+However, toolbox.js only defines where the blocks are located and how to organise them. Each blocks needs more specific instructions to define its appearance and its function.
 
-## Input Blocks
+The block definitions are usually located in different files categorised by its category. For example, blocks for controlling the R32-D32 Droid's lights are defined in `src/blocks/lights.js`.
 
-## Statement Blocks
+To create a new block, you can create a new file to define them, preferably under the `src/blocks/` directory.
 
-### with Parameter(s)
+## Defining a New Block
+There are some ways to do it via JavaScript, and this is how I do it in the R32-D32 Droid Blockly Code Editor.
+
+For each block defined in the desired category in `src/toolbox.js`, create a new variable containing an object literal to define their properties. A basic block definition would be this:
+
+```js
+const customBlock = {
+	type: 'block_identifier', // remember this?
+	message0: 'do stuff',
+	colour: 120,
+}
+```
+
+## Connections
+
+## Arguments
+
+## Outputs
 
 ## Loop Blocks
+
+## Exporting Blockly BlockDefinitions
+
+Then, export a variable called `blocks` that contains Blockly's BlockDefinitions. A detailed instructions will be explained [here].
+
+## Including in index.js
+
+Then, include your file by editing `src/index.js`, and by doing the following:
+
+At the start of the `src/index.js` file, add:
+```js
+import * as CustomBlocks from './blocks/custom'; // custom name and your file name (without the .js extension)
+```
+This line will include the exported variables from your newly written file.
+
+Then, run this function from Blockly:
+```js
+Blockly.common.defineBlocks(CustomBlocks.blocks);
+```
+This function tells Blockly to define the blocks that you've defined in the exported blocks variable under CustomBlocks (hence, under `src/blocks/custom.js`).
+
+You're done!
 
 # Code Generation
 The file located to generate MicroPython code is located at [`src/generators/micropython.js`]().
@@ -172,3 +215,21 @@ hcsr04
 </details>
 
 ## Blocks Code Generation Definition
+
+---
+
+# Existing Blocks
+These are some documentation about each blocks, categorised by its block definiton file under `src/blocks/`
+
+## python.js
+### Default Blocks Extensions
+
+### Debugging
+
+### Time
+
+## lights.js
+
+## sensors.js
+
+## motor.js
