@@ -4,7 +4,7 @@ This project is based on [Google's, now RaspberryPiFoundation's Blockly project]
 ## Blocks Workspace
 The workspace is the main and most important part of Blockly, and hence the R32‐D32 Blockly Code Editor. It contains the blocks for the user to write their program.
 
-A more detailed explanation on how to create and modify blocks is explained [here]().
+A more detailed explanation on how to create and modify blocks is explained [here](https://github.com/altaf-creator/droid-esp32-blockly/wiki/Modifying-and-Creating-Blocks).
 
 ## Code Generation
 From the [the official docs](https://developers.google.com/blockly/guides/create-custom-blocks/code-generation/overview),
@@ -21,7 +21,7 @@ For this port of Blockly, the R32-D32 Blockly Code Editor generates MicroPython 
 
 This generated code is what will be sent to the ESP32 in the R32-D32 Droid Kit, and again, what will be executed by the ESP32.
 
-A more detailed explanation on code generation works and how to expand it is explained [here](#).
+A more detailed explanation on code generation works and how to expand it is explained [here](https://github.com/altaf-creator/droid-esp32-blockly/wiki/Modifying-and-Creating-Blocks#code-generation).
 
 # Custom Systems
 These are some additional system that I added on top of Blockly to make it work with the R32-D32 Droid Kit.
