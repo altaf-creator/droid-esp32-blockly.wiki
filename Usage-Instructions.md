@@ -10,4 +10,4 @@ Coding your R32-D32 Droid Kit is easy! Here's a detailed step-by-step instructio
 6. Your code is flashed!
 
 # How it Works
-Look at [index.js and a Quick Overview of Blockly](https://github.com/altaf-creator/droid-esp32-blockly/wiki/index.js-and-a-Quick-Overview-of-Blockly)
+Look at [Technicalities of R32-D32 Blockly Code Editor](https://github.com/altaf-creator/droid-esp32-blockly/wiki/Technicalities-of-R32%E2%80%90D32-Blockly-Code-Editor)
