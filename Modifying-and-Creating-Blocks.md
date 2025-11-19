@@ -154,17 +154,98 @@ For each block defined in the desired category in `src/toolbox.js`, create a new
 const customBlock = {
 	type: 'block_identifier', // remember this?
 	message0: 'do stuff',
+	style: 'math_blocks',
 	colour: 120,
 }
 ```
 
+| property | explanation |
+| --- | --- |
+| `type` | the identifier of the block. this will be used everywhere when referring to this specific block, hence it must be consistent and unique. |
+| `messageX` | the text shown on the block. |
+| `style` | the style of the block. again, like a class in css. do read the official documentation. |
+| `colour` | the colour of the block. overrides `style` i think |
+
 ## Connections
+A block needs to know on how should it connect to other blocks, and can be done so by adding either the `previousStatement` property, `nextStatement` property, or both with a value of `null`.
 
-## Arguments
+```js
+const customBlock = {
+	type: 'block_identifier', // remember this?
+	message0: 'do stuff',
+	style: 'math_blocks',
+	colour: 120,
+	previousStatement: null,
+	nextStatement: null,
+}
+```
 
-## Outputs
+| property | explanation |
+| --- | --- |
+| `previousStatement` | adds a concave "notch" on top of the block, so that this block can be stacked vertically below another block. |
+| `nextStatement` | adds a convex "tab" on the bottom of the block, so that other blocks can be stacked vertically below this block. |
 
-## Loop Blocks
+If you don't want any one of the "notches", remove the property entirely. 
+
+Usually, blocks representing method statements has both statements, indicating that this method can be stacked. For example:
+
+```js
+// src/blocks/motor.js
+
+//...
+const turnOffMotor = {
+	type: 'movement_stop_move',
+	message0: 'turn off motor',
+	previousStatement: null,
+	nextStatement: null,
+	colour: 4,
+	tooltip: '',
+	helpUrl: '',
+};
+//...
+```
+will result in ...  
+![turn off motor block](https://i.imgur.com/ZI0qsW6.png)
+
+Another example would be a loop break. In most programming langauges, any statement written after a loop break would not be run. Hence, it's better not to have a `nextStatement` "tab" below the block.
+
+```js
+{
+// ...
+	previousStatement: null,
+	// no nextStatement property here.
+// ...
+}
+```
+
+![break loop](https://i.imgur.com/3Ns5bGq.png)
+
+### Outputs
+
+Another type of blocks are blocks that can be inputted into another blocks. Let's call it output blocks. For example,  
+![temperature output block](https://i.imgur.com/IDoikiS.png)
+
+To create such blocks, add an `output` property with a value of a String containing it's data type name. A common output data type is `'Number'`.
+
+```js
+// src/blocks/sensors.js
+
+// ...
+const temp = {
+	type: 'sensors_temperature',
+	message0: 'read temperature in Celcius',
+	colour: 190,
+	tooltip: '',
+	helpUrl: '',
+	output: 'Number',
+};
+// ...
+```
+
+## Inputs
+### Parameters
+
+### Loop Blocks
 
 ## Exporting Blockly BlockDefinitions
 
